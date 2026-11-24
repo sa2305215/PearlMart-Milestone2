@@ -1,11 +1,11 @@
 # Sprint planning evidence — recorded 25 November 2026
 
-This record reconstructs the documented planning baseline from GitHub activity. It is not meeting minutes; attendance, meeting times, team agreement and unrecorded assignments require confirmation.
+Initial team discussion took place on 22 October 2026, the assignment announcement date, as reported by the team. The formal GitHub sprint schedule was recorded on 23 November 2026.
 
 ## Verified planning activity
 - 23 Nov: backlog issues #3–#12 created at 06:36 UTC (09:36 Qatar).
 - 23 Nov: planning documents committed (9fd129ad, 461ed080, 591878d3, d7b06570).
-- 23 Nov: sprint dates revised in commit [b49ae24e](../commit/b49ae24e) by sa2305215.
+- 23 Nov: sprint dates revised in commit [b49ae24e](https://github.com/sa2305215/PearlMart-Milestone2/commit/b49ae24e) by sa2305215.
 - 23 Nov: sequence review PR #2 merged by sa2402368 at 19:17 UTC.
 - 23 Nov: NFR review PR #13 opened at 19:26 UTC; issue #4 assigned to sa2402368.
 - Java project structure exists on feat/project-structure; completion not verified.
@@ -26,10 +26,12 @@ This record reconstructs the documented planning baseline from GitHub activity. 
 
 Sprint 1 goal: finalize design and verification preparation (10 estimated points plus sequence review and shared evidence). Sprint 2 goal: implement, integrate and verify the prototype (22 estimated points, including final packaging). Shared evidence: 2 points, not double-counted. The Nov 28 deadline is reserved for final verification and submission.
 
-## Confirmation needed from team
-- Actual planning meeting date/time, participants and agreed sprint commitments.
-- Actual owners for unassigned issues, capacity and any changes to estimates.
-- Actual Sprint 1 review and retrospective outcomes; Sprint 2 planning and subsequent review/retrospective when held.
-- Project board and roadmap URL/screenshots once configured.
+## Individual contributions through 25 November
 
-See [Scrum plan](SCRUM_PLAN.md), [review and retrospective template](SPRINT_REVIEW_RETRO_TEMPLATE.md), and the repository issues/PRs for acceptance criteria and source evidence.
+| Member | Recorded contribution | Evidence |
+|---|---|---|
+| sa2305215 | Uploaded UC04 and UC13 sequence diagrams and README; repository backlog and sprint planning documentation | [66d47336](https://github.com/sa2305215/PearlMart-Milestone2/commit/66d47336), [b49ae24e](https://github.com/sa2305215/PearlMart-Milestone2/commit/b49ae24e) |
+| sa2402368 | Assigned sequence review and Task 2; merged sequence review PR and uploaded constraints/NFR document | [#1](https://github.com/sa2305215/PearlMart-Milestone2/issues/1), [#4](https://github.com/sa2305215/PearlMart-Milestone2/issues/4), [#2](https://github.com/sa2305215/PearlMart-Milestone2/pull/2), [#13](https://github.com/sa2305215/PearlMart-Milestone2/pull/13) |
+| hafsa-ht2314077 | Repository health check and Java implementation outline, including application and controller structure | [2f7b766b](https://github.com/sa2305215/PearlMart-Milestone2/commit/2f7b766b), [f328392a](https://github.com/sa2305215/PearlMart-Milestone2/commit/f328392a) |
+
+The contribution record reflects repository activity to date. Issues without a recorded assignee remain unassigned.
