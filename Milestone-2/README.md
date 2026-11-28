@@ -29,6 +29,8 @@ Tax defaults to 0%. These values are prototype assumptions, supplied as
 - [Route A test cases and actual results](TESTING.md) cover both workflows and transaction consistency.
 - [Sprint planning evidence](../docs/SPRINT_PLANNING_EVIDENCE.md) records the available team history.
 
-[Repository](https://github.com/sa2305215/PearlMart-Milestone2) · [Projects](https://github.com/sa2305215/PearlMart-Milestone2/projects) · [Milestones](https://github.com/sa2305215/PearlMart-Milestone2/milestones)
+[Repository](https://github.com/sa2305215/PearlMart-Milestone2) · [Projects](https://github.com/users/sa2305215/projects/3) · [Milestones](https://github.com/sa2305215/PearlMart-Milestone2/milestone/1)
 
 [Windows CI evidence](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) · [Verified implementation commit](https://github.com/sa2305215/PearlMart-Milestone2/commit/84112ce8d5a248da861a362496fcdafab3c9f002)
+
+[Working Word report](PearlMart-Milestone-2-Working-Report.docx)
