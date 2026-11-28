@@ -1,5 +1,9 @@
 # Route A functional testing
 
+## Test plan and traceability
+
+The team selected Route A in the [original test plan discussion for issue #6](https://github.com/sa2305215/PearlMart-Milestone2/issues/6#issuecomment-7219758149). Route A requires at least three functional cases per use case. The current suite contains three UC04 cases and four UC13 cases. The matrix below records the planned inputs and expected outcomes. The results section links the Windows execution evidence tracked in [issue #10](https://github.com/sa2305215/PearlMart-Milestone2/issues/10).
+
 Run `mvn clean test` from `Milestone-2`. Each JUnit case starts with fresh in-memory inventory. The automated cases exercise the same inventory and sales methods used by JavaFX. Run the GUI separately on Windows 11 to verify navigation, validation feedback, totals, receipts, and live stock refresh.
 
 | Case | Technique and test data | Expected result |
