@@ -1,6 +1,17 @@
 # Sprint planning evidence — recorded 25 November 2026
 
-Initial team discussion took place on 22 October 2026, the assignment announcement date, as reported by the team. The formal GitHub sprint schedule was recorded on 23 November 2026.
+Initial team discussion took place on 22 October 2026, the assignment announcement date, as reported by the team. The team recorded its original backlog schedule on 23 November 2026.
+
+## Current GitHub Project schedule
+
+The [Project Roadmap](https://github.com/users/sa2305215/projects/3/views/5) is the source for the configured iteration dates. Both ranges are inclusive.
+
+| Sprint | Configured dates | Goal |
+| --- | --- | --- |
+| Sprint 1 | November 18–22, 2026 | Design and test preparation |
+| Sprint 2 | November 23–27, 2026 | Implementation, integration, and verification |
+
+November 28 is the submission day. Issue #1 is assigned to Sprint 1. Issue #12 covers both sprints and has no single iteration assignment. The dates in the historical baseline below are the original planning estimates recorded on November 23. Use the Project dates above when referring to the current sprint schedule. Use verified activity dates when documenting work, reviews, and retrospectives.
 
 ## Verified planning activity
 - 23 Nov: backlog issues #3–#12 created at 06:36 UTC (09:36 Qatar).
@@ -10,7 +21,7 @@ Initial team discussion took place on 22 October 2026, the assignment announceme
 - 23 Nov: NFR review PR #13 opened at 19:26 UTC; issue #4 assigned to sa2402368.
 - Java project structure exists on feat/project-structure; completion not verified.
 
-## Sprint backlog baseline (planned dates, not actual start/finish)
+## Historical sprint backlog baseline recorded November 23
 | Sprint | Issue | Task | Points | Planned start | Target | Verified status / owner |
 |---|---|---|---:|---|---|---|
 | 1 | #3 | Focused class diagram | 3 | Nov 23 | Nov 25 | Open; unassigned |
