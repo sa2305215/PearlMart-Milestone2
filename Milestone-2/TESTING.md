@@ -12,4 +12,8 @@ Run `mvn clean test` from `Milestone-2`. Each JUnit case starts with fresh in-me
 | UC13 cancel | State transition with two pending units. | One cancellation record, no completed receipt, no deduction. |
 | UC13 recheck | Pending quantity 2, then available stock drops to 1 on the second line. | Confirmation fails and neither line is deducted by the pending sale. |
 
-Record actual outcomes and attach the Maven or Actions log. Capture Windows 11 GUI evidence for a successful stock addition, a confirmed sale, an insufficient-stock error, and cancellation.
+## Actual results
+
+All seven cases passed on the GitHub-hosted Windows runner with Temurin JDK 21. Maven reported seven tests, zero failures, zero errors, and zero skips. The actual outcomes matched every expected result in the table. [Workflow run](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) · [Maven job log](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/job/141070657059) · [Surefire reports](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/artifacts/15274019598).
+
+Interactive Windows 11 GUI verification remains pending. Capture a successful stock addition, a confirmed sale and receipt, an insufficient-stock error, and a cancellation. These screenshots exercise the interface beyond the automated service tests.
