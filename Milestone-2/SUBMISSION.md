@@ -7,6 +7,8 @@
 - [Tested implementation commit](https://github.com/sa2305215/PearlMart-Milestone2/commit/84112ce8d5a248da861a362496fcdafab3c9f002)
 - [Windows CI run and artifacts](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189)
 
+[Scrum and GitHub evidence](SCRUM_EVIDENCE.md)
+
 ## Verification remaining
 
 - Capture interactive Windows 11 evidence for UC04 and UC13.

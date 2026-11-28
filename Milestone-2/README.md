@@ -21,6 +21,8 @@ The prototype applies a 5% demonstration discount for subtotals of QAR 100 or mo
 Tax defaults to 0%. These values are prototype assumptions, supplied as
 `SalesFacade.PricingRules` at startup. Adjustments round to two decimal places.
 
+[Scrum and GitHub evidence](SCRUM_EVIDENCE.md)
+
 ## Design and verification
 
 - `design/` contains the existing Visual Paradigm models, image exports, and constraints/NFR material.
