@@ -32,3 +32,12 @@ PR #13 merged on November 27. PRs #14 and #15 merged on November 28. PR #15 cont
 | Sprint 2 retrospective | The issue and CI history show progress and pending verification. | Actual discussion, lessons learned, and agreed improvement actions. |
 
 Record the team’s accounts of these activities in [issue #12](https://github.com/sa2305215/PearlMart-Milestone2/issues/12) using the [review and retrospective template](../docs/SPRINT_REVIEW_RETRO_TEMPLATE.md).
+
+## Individual retrospective reflection
+
+- **What helped:** GitHub peer reviews helped improve the NFRs, focused class diagram, and design-pattern diagrams. [NFR review](https://github.com/sa2305215/PearlMart-Milestone2/pull/13) · [Class diagram review](https://github.com/sa2305215/PearlMart-Milestone2/pull/14) · [Pattern discussion](https://github.com/sa2305215/PearlMart-Milestone2/pull/15)
+- **What slowed the work:** Reconciling differences between the UML diagrams and the implementation took time, especially for class names, data types, and responsibilities.
+- **Suggested improvement:** Agree on shared class names, types, and responsibilities earlier, then check UML and code consistency throughout each sprint.
+- **GUI verification:** The contributor reported that they had not personally tested both Add Goods and Process Sale in the finished app. Team-level interactive verification remains unconfirmed.
+
+This is an individual reflection. The dates, participants, and agreed actions for the team's retrospectives remain unconfirmed.
