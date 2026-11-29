@@ -22,13 +22,15 @@ The issue bodies contain acceptance criteria, priorities, and estimates. The [pl
 
 PR #13 merged on November 27. PRs #14 and #15 merged on November 28. PR #15 contains review feedback and a follow-up in the discussion. The implementation is on `main`. Follow the issue evidence for [UC04](https://github.com/sa2305215/PearlMart-Milestone2/issues/7), [UC13](https://github.com/sa2305215/PearlMart-Milestone2/issues/8), [pattern design and review](https://github.com/sa2305215/PearlMart-Milestone2/pull/15), [test execution](https://github.com/sa2305215/PearlMart-Milestone2/issues/10), and [report and submission](https://github.com/sa2305215/PearlMart-Milestone2/issues/11). The [Windows CI run](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) reports seven passing Route A tests.
 
+The November 29 sequence revision aligned UC04 and UC13 with the final class diagram. UC04 now shows the inventory item creator, and UC13 routes sale operations through the sales facade. [Design revision commit](https://github.com/sa2305215/PearlMart-Milestone2/commit/8036557d6cc95127b1780ed90f99c8d8f7dd43f1) · [Latest sequence diagrams](design/README.md#latest-sequence-diagrams)
+
 ## Sprint reviews and retrospectives
 
 | Record | Evidence available | Team record needed |
 | --- | --- | --- |
 | Sprint 1 review | Sequence, constraints, class, and pattern PRs show deliverables and peer feedback. | Actual review date, participants, demonstrated work, feedback, and accepted or carried-over items. |
 | Sprint 1 retrospective | A team member reported that peer feedback improved NFRs and the class model, and proposed earlier agreement on class names, types, and responsibilities. [Issue #12 reflection](https://github.com/sa2305215/PearlMart-Milestone2/issues/12#issuecomment-7258415386) | Meeting date, participants, and agreed actions. |
-| Sprint 2 review | Java implementation and Windows CI show delivered workflows and automated results. | Actual review date, participants, demonstration and feedback, and remaining items. |
+| Sprint 2 review | The Java implementation, Windows CI, and [interactive demo](evidence/README.md) show the delivered workflows and test results. | Actual review date, participants, demonstration and feedback, and remaining items. |
 | Sprint 2 retrospective | A team member proposed checking UML against code throughout development, identifying the latest files, and allowing more integration time. [Issue #12 reflection](https://github.com/sa2305215/PearlMart-Milestone2/issues/12#issuecomment-7258415386) | Meeting date, participants, and agreed actions. |
 
 Record the team’s accounts of these activities in [issue #12](https://github.com/sa2305215/PearlMart-Milestone2/issues/12) using the [review and retrospective template](../docs/SPRINT_REVIEW_RETRO_TEMPLATE.md).
@@ -38,5 +40,5 @@ Record the team’s accounts of these activities in [issue #12](https://github.c
 - **What helped:** GitHub peer reviews helped improve the NFRs, focused class diagram, and design-pattern diagrams. [NFR review](https://github.com/sa2305215/PearlMart-Milestone2/pull/13) · [Class diagram review](https://github.com/sa2305215/PearlMart-Milestone2/pull/14) · [Pattern discussion](https://github.com/sa2305215/PearlMart-Milestone2/pull/15)
 - **What slowed the work:** Reconciling differences between the UML diagrams and the implementation took time, especially for class names, data types, and responsibilities.
 - **Suggested improvement:** Agree on shared class names, types, and responsibilities earlier, then check UML and code consistency throughout each sprint.
-- **GUI verification:** The contributor reported that they had not personally tested both Add Goods and Process Sale in the finished app. Team-level interactive verification remains unconfirmed.
+- **GUI verification:** The contributor reported that they had not personally tested both workflows. The [interactive demo evidence](evidence/README.md) now documents manual checks of Add Goods and Process Sale. The sale screenshots use a 5% tax setting, while the repository prototype defaults to 0%. The [testing record](TESTING.md#interactive-demo) documents the difference.
 
