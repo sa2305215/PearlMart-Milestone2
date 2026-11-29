@@ -154,7 +154,7 @@ public class AddGoodsController {
     	
     	try {
     		InventoryItem item = inventoryService.commitAddition();
-    		System.out.println("Saved item name: " + item.getName());
+    		
     		resetPreview();
     		resultLabel.setText(String.format("Goods added successfully. Item: %s. Updated quantity: %d.",item.getName(),item.getAvailableQuantity()));
     	} catch (RuntimeException exception) {
@@ -187,6 +187,7 @@ public class AddGoodsController {
     		InventoryItem existingItem = inventoryService.findByCode(id);
     		BigDecimal price;
     		
+    		//validates if item exists or not and applies conditions accordingly 
     		if (existingItem==null ) {
     			price = new BigDecimal(priceField.getText().trim());
     			
@@ -200,7 +201,7 @@ public class AddGoodsController {
     		placeOfOriginField.getText().trim(),expirationDateField.getValue(),
     		commentsField.getText());
     		
-    		System.out.println("Controller name: " + details.getName());
+    		
     		
     		int potentialQuantity = inventoryService.previewAddition(details, quantity);
     		int currentQuantity=0;
