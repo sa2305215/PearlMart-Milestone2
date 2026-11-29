@@ -2,6 +2,17 @@
 
 The JavaFX prototype implements UC04 Add Goods and UC13 Process Sale using one shared inventory. The sale workflow includes UC14 stock verification, UC15 payable amount calculation, UC16 discount and tax rules, and UC17 pending-sale cancellation.
 
+## Team
+
+| Member | GitHub username | Scrum role | Milestone 2 responsibilities |
+| --- | --- | --- | --- |
+| Sarah Al-Hajri | `sa2305215` | Scrum Master | Maintained the backlog and sprint planning record and prepared the UC04 and UC13 sequence diagrams. |
+| Shamma Alkaabi | `sa2402368` | Product Owner | Reviewed the sequence diagrams and contributed the constraints and NFRs, focused class diagram, and design patterns. |
+| Hafsa Moulana Tazumullck | `hafsa-ht2314077` | Developer | Prepared the Java scaffold and worked on Process Sale and integration. |
+| AlMayasa Al-Khelaifi | `aa2403264` | Developer | Worked on Add Goods and test planning and reviewed the constraints and class model. |
+
+[GitHub Project](https://github.com/users/sa2305215/projects/3) · [Scrum and contribution evidence](Milestone-2/SCRUM_EVIDENCE.md)
+
 ## Requirements
 
 - Java JDK 25
