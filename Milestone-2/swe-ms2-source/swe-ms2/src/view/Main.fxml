@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MainController">
+   <top>
+      <VBox prefHeight="116.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="BOTTOM_CENTER" prefHeight="71.0" prefWidth="600.0" text="Pearl Mart" textOverrun="CENTER_ELLIPSIS">
+               <font>
+                  <Font size="30.0" />
+               </font>
+            </Label>
+            <Label alignment="TOP_CENTER" contentDisplay="CENTER" prefHeight="19.0" prefWidth="600.0" text="Inventory Management System">
+               <font>
+                  <Font size="21.0" />
+               </font>
+            </Label>
+            <Label alignment="BOTTOM_CENTER" contentDisplay="CENTER" prefHeight="21.0" prefWidth="600.0" text="Main Menu">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+         <children>
+            <HBox prefHeight="80.0" prefWidth="600.0">
+               <children>
+                  <Label alignment="BOTTOM_CENTER" contentDisplay="CENTER" prefHeight="44.0" prefWidth="301.0" style="-fx-background-color: transparent;" text="Add Goods">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                     <opaqueInsets>
+                        <Insets top="10.0" />
+                     </opaqueInsets>
+                     <HBox.margin>
+                        <Insets top="10.0" />
+                     </HBox.margin>
+                  </Label>
+                  <Label alignment="BOTTOM_CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="61.0" prefWidth="322.0" text="Process Sale">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="63.0" prefWidth="600.0">
+               <children>
+                  <Label alignment="CENTER" prefHeight="36.0" prefWidth="279.0" text="Register new item or increase existing stock" />
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="35.0" prefWidth="322.0" text="Process purchases, calculate totals and generate receipts">
+                     <padding>
+                        <Insets right="10.0" />
+                     </padding>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="172.0" prefWidth="600.0">
+               <children>
+                  <Button contentDisplay="BOTTOM" mnemonicParsing="false" onAction="#handleOpenAddGoods" prefHeight="23.0" prefWidth="155.0" text="Add Goods">
+                     <HBox.margin>
+                        <Insets left="75.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Label prefHeight="4.0" prefWidth="175.0" text="                 " />
+                  <Button alignment="CENTER" contentDisplay="RIGHT" graphicTextGap="9.0" mnemonicParsing="false" onAction="#handleOpenProcessSale" prefHeight="19.0" prefWidth="141.0" text="Process Sale">
+                     <HBox.margin>
+                        <Insets right="90.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+   <bottom>
+      <HBox prefHeight="46.0" prefWidth="600.0" BorderPane.alignment="CENTER" />
+   </bottom>
+</BorderPane>
