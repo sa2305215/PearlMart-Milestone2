@@ -11,6 +11,26 @@
 
 The issue bodies contain acceptance criteria, priorities, and estimates. The [planning record](SPRINT_PLANNING_EVIDENCE.md) preserves the historical baseline and documented estimates. Issue [#12](https://github.com/sa2305215/PearlMart-Milestone2/issues/12) tracks evidence across both sprints. The configured dates describe the Project iterations. Actual activity dates are given in the linked GitHub records.
 
+## Dated Product Backlog snapshot
+
+**Observed November 29, 2026 (Qatar time).** The Project showed **9 issues Done** and **2 In Progress**. Sprint 1 had five issues Done. Sprint 2 had four Done and one In Progress. The shared Scrum evidence issue was In Progress and had no single Sprint field value. This is a post-sprint snapshot. [Live Product Backlog](https://github.com/users/sa2305215/projects/3)
+
+| Issue | Sprint | Assignee | Project status | Priority | Estimate | Linked PR |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [#1 Sequence diagram review](https://github.com/sa2305215/PearlMart-Milestone2/issues/1) | 1 | sa2402368 | Done | — | — | [#2](https://github.com/sa2305215/PearlMart-Milestone2/pull/2) merged |
+| [#3 Focused class diagram](https://github.com/sa2305215/PearlMart-Milestone2/issues/3) | 1 | sa2402368 | Done | High | 3 | [#14](https://github.com/sa2305215/PearlMart-Milestone2/pull/14) merged |
+| [#4 Constraints and NFRs](https://github.com/sa2305215/PearlMart-Milestone2/issues/4) | 1 | sa2402368 | Done | High | 2 | [#13](https://github.com/sa2305215/PearlMart-Milestone2/pull/13) merged |
+| [#5 Design patterns](https://github.com/sa2305215/PearlMart-Milestone2/issues/5) | 1 | sa2402368 | Done | High | 3 | [#15](https://github.com/sa2305215/PearlMart-Milestone2/pull/15) merged |
+| [#6 Test planning](https://github.com/sa2305215/PearlMart-Milestone2/issues/6) | 1 | aa2403264 | Done | High | 2 | [#16](https://github.com/sa2305215/PearlMart-Milestone2/pull/16) open |
+| [#7 UC04 Add Goods](https://github.com/sa2305215/PearlMart-Milestone2/issues/7) | 2 | aa2403264 | Done | High | 5 | [#18](https://github.com/sa2305215/PearlMart-Milestone2/pull/18) merged |
+| [#8 UC13 Process Sale](https://github.com/sa2305215/PearlMart-Milestone2/issues/8) | 2 | hafsa-ht2314077 | Done | High | 8 | [#17](https://github.com/sa2305215/PearlMart-Milestone2/pull/17) merged |
+| [#10 Run tests and collect evidence](https://github.com/sa2305215/PearlMart-Milestone2/issues/10) | 2 | aa2403264, hafsa-ht2314077 | Done | High | 3 | — |
+| [#11 Final report and submission](https://github.com/sa2305215/PearlMart-Milestone2/issues/11) | 2 | — | In Progress | High | 3 | — |
+| [#19 Integrate both use cases](https://github.com/sa2305215/PearlMart-Milestone2/issues/19) | 2 | aa2403264, hafsa-ht2314077 | Done | — | — | [#21](https://github.com/sa2305215/PearlMart-Milestone2/pull/21) merged |
+| [#12 Scrum evidence](https://github.com/sa2305215/PearlMart-Milestone2/issues/12) | Cross-sprint | — | In Progress | High | 2 | — |
+
+The [November 23 planning baseline](SPRINT_PLANNING_EVIDENCE.md#historical-sprint-backlog-baseline-recorded-november-23) records earlier states. For example, the constraints and NFR issue moved from **In Review** to **Done**, and both implementation issues moved from **Open** in the planning record to **Done** on the Project. The table counts issue cards. The Project also showed a separate merged PR card marked Done.
+
 ## Collaboration and individual contributions
 
 | Account | Verified contribution | Evidence |
