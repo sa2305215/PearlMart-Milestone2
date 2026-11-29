@@ -1,6 +1,6 @@
 # Running the PearlMart app (Eclipse + JavaFX)
 
-The Eclipse project is in `swe-ms2-source/swe-ms2`. JavaFX is **not** bundled with Java
+The Eclipse project is in `Milestone-2/swe-ms2-source/swe-ms2`. JavaFX is **not** bundled with Java
 or stored in this repo, so a fresh clone will not run until you finish the steps below.
 
 ## 1. Install
@@ -18,7 +18,7 @@ You need its `lib` folder later.
 
 1. Open Eclipse with a workspace **outside** the repo (e.g. `C:\eclipse-workspace`).
 2. **File → Import → General → Existing Projects into Workspace**.
-3. Select the folder `swe-ms2-source/swe-ms2` and click **Finish**.
+3. Select the folder `Milestone-2/swe-ms2-source/swe-ms2` and click **Finish**.
 
 ## 3. Point Eclipse at your JDK
 
