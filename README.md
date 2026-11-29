@@ -3,7 +3,7 @@
 The [Milestone-2 submission folder](Milestone-2/) contains the JavaFX project, run instructions, sample data, Visual Paradigm files, design artifacts, Route A tests, and available Scrum evidence.
 
 - [Build and run the prototype](Milestone-2/README.md)
-- [Eclipse setup for `swe-ms2-source` (JavaFX config, read before running on a new device)](swe-ms2-source/README.md)
+- [Eclipse setup for `swe-ms2-source` (JavaFX config, read before running on a new device)](Milestone-2/swe-ms2-source/README.md)
 - [Test cases and results](Milestone-2/TESTING.md) · [Windows CI evidence](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189)
 - [Design artifacts](Milestone-2/design/) · [Sprint planning evidence](docs/SPRINT_PLANNING_EVIDENCE.md)
 - [Milestone 2 backlog](https://github.com/sa2305215/PearlMart-Milestone2/issues?q=is%3Aissue+M2) · [Repository projects](https://github.com/users/sa2305215/projects/3) · [Repository milestones](https://github.com/sa2305215/PearlMart-Milestone2/milestone/1)
