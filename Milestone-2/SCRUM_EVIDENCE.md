@@ -1,0 +1,43 @@
+# Milestone 2 Scrum and GitHub evidence
+
+## Sprint planning and tracking
+
+| Sprint | Configured dates | Goal | Backlog |
+| --- | --- | --- | --- |
+| [Sprint 1](https://github.com/users/sa2305215/projects/3/views/3) | November 18–22, 2026 | Prepare the sequence diagrams, focused class model, constraints and NFRs, pattern designs, and test plan. | #1, #3–#6 |
+| [Sprint 2](https://github.com/users/sa2305215/projects/3/views/4) | November 23–27, 2026 | Implement and integrate the JavaFX workflows, verify them, and prepare the submission package. | #7–#11 |
+
+[Product Backlog](https://github.com/users/sa2305215/projects/3) · [Sprint Backlog](https://github.com/users/sa2305215/projects/3/views/2) · [Roadmap](https://github.com/users/sa2305215/projects/3/views/5) · [Board](https://github.com/users/sa2305215/projects/3/views/6) · [Milestone](https://github.com/sa2305215/PearlMart-Milestone2/milestone/1)
+
+The issue bodies contain acceptance criteria, priorities, and estimates. The [planning record](SPRINT_PLANNING_EVIDENCE.md) preserves the historical baseline and documented estimates. Issue [#12](https://github.com/sa2305215/PearlMart-Milestone2/issues/12) tracks evidence across both sprints. The configured dates describe the Project iterations. Actual activity dates are given in the linked GitHub records.
+
+## Collaboration and individual contributions
+
+| Account | Verified contribution | Evidence |
+| --- | --- | --- |
+| sa2305215 | Added use-case sequence models and recorded sprint planning. | [Sequence models](https://github.com/sa2305215/PearlMart-Milestone2/commit/66d47336), [planning update](https://github.com/sa2305215/PearlMart-Milestone2/commit/b49ae24e) |
+| sa2402368 | Approved the sequence review PR and authored the constraints, class diagram, and design pattern PRs. | [Sequence review](https://github.com/sa2305215/PearlMart-Milestone2/pull/2), [constraints](https://github.com/sa2305215/PearlMart-Milestone2/pull/13), [class diagram](https://github.com/sa2305215/PearlMart-Milestone2/pull/14), [patterns](https://github.com/sa2305215/PearlMart-Milestone2/pull/15) |
+| hafsa-ht2314077 | Committed the initial Java scaffold on the feature branch and gave feedback on the Facade model. | [Scaffold commit](https://github.com/sa2305215/PearlMart-Milestone2/commit/f328392a), [pattern discussion](https://github.com/sa2305215/PearlMart-Milestone2/pull/15) |
+| aa2403264 | Requested changes on the constraints and class diagram PRs. The Project also lists this account as the assignee for test planning and UC04. | [Constraints review](https://github.com/sa2305215/PearlMart-Milestone2/pull/13), [class diagram review](https://github.com/sa2305215/PearlMart-Milestone2/pull/14), [test planning](https://github.com/sa2305215/PearlMart-Milestone2/issues/6), [UC04](https://github.com/sa2305215/PearlMart-Milestone2/issues/7) |
+
+PR #13 merged on November 27. PRs #14 and #15 merged on November 28. PR #15 contains review feedback and a follow-up in the discussion. The implementation is on `main`. Follow the issue evidence for [UC04](https://github.com/sa2305215/PearlMart-Milestone2/issues/7), [UC13](https://github.com/sa2305215/PearlMart-Milestone2/issues/8), [patterns](https://github.com/sa2305215/PearlMart-Milestone2/issues/9), [test execution](https://github.com/sa2305215/PearlMart-Milestone2/issues/10), and [report and submission](https://github.com/sa2305215/PearlMart-Milestone2/issues/11). The [Windows CI run](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) reports seven passing Route A tests.
+
+## Sprint reviews and retrospectives
+
+| Record | Evidence available | Team record needed |
+| --- | --- | --- |
+| Sprint 1 review | Sequence, constraints, class, and pattern PRs show deliverables and peer feedback. | Actual review date, participants, demonstrated work, feedback, and accepted or carried-over items. |
+| Sprint 1 retrospective | The planning record contains estimates and issue history. | Actual discussion, challenges, and agreed improvement actions. |
+| Sprint 2 review | Java implementation and Windows CI show delivered workflows and automated results. | Actual review date, participants, demonstration and feedback, and remaining items. |
+| Sprint 2 retrospective | The issue and CI history show progress and pending verification. | Actual discussion, lessons learned, and agreed improvement actions. |
+
+Record the team’s accounts of these activities in [issue #12](https://github.com/sa2305215/PearlMart-Milestone2/issues/12) using the [review and retrospective template](../docs/SPRINT_REVIEW_RETRO_TEMPLATE.md).
+
+## Individual retrospective reflection
+
+- **What helped:** GitHub peer reviews helped improve the NFRs, focused class diagram, and design-pattern diagrams. [NFR review](https://github.com/sa2305215/PearlMart-Milestone2/pull/13) · [Class diagram review](https://github.com/sa2305215/PearlMart-Milestone2/pull/14) · [Pattern discussion](https://github.com/sa2305215/PearlMart-Milestone2/pull/15)
+- **What slowed the work:** Reconciling differences between the UML diagrams and the implementation took time, especially for class names, data types, and responsibilities.
+- **Suggested improvement:** Agree on shared class names, types, and responsibilities earlier, then check UML and code consistency throughout each sprint.
+- **GUI verification:** The contributor reported that they had not personally tested both Add Goods and Process Sale in the finished app. Team-level interactive verification remains unconfirmed.
+
+This is an individual reflection. The dates, participants, and agreed actions for the team's retrospectives remain unconfirmed.

@@ -1,23 +1,13 @@
 # PearlMart Milestone 2
 
-## Current design
+The [Milestone-2 submission folder](Milestone-2/) contains the JavaFX project, run instructions, sample data, Visual Paradigm files, design artifacts, Route A tests, and available Scrum evidence.
 
-The [editable Visual Paradigm project](PearlMart%20Design%20Sequence%20Diagrams.vpp)
-contains the design sequence diagrams for UC04 Add Goods and UC13 Process Sale.
-The sale sequence includes UC14 stock verification, UC15 payable amount calculation,
-UC16 discount and tax rules, and UC17 pending-sale cancellation.
+- [Build and run the prototype](Milestone-2/README.md)
+- [Eclipse setup for `swe-ms2-source` (JavaFX config, read before running on a new device)](swe-ms2-source/README.md)
+- [Test cases and results](Milestone-2/TESTING.md) · [Windows CI evidence](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189)
+- [Design artifacts](Milestone-2/design/) · [Sprint planning evidence](docs/SPRINT_PLANNING_EVIDENCE.md)
+- [Milestone 2 backlog](https://github.com/sa2305215/PearlMart-Milestone2/issues?q=is%3Aissue+M2) · [Repository projects](https://github.com/users/sa2305215/projects/3) · [Repository milestones](https://github.com/sa2305215/PearlMart-Milestone2/milestone/1)
 
-## Running the app
+The JavaFX prototype implements UC04 Add Goods and UC13 Process Sale, including UC14 stock verification, UC15 payable calculation, UC16 discount and tax rules, and UC17 pending-sale cancellation. The workflows share one inventory.
 
-Read the [setup guide](swe-ms2-source/README.md) before running on a new device.
-JavaFX has to be installed and configured in Eclipse first.
-
-## Remaining deliverables
-
-- Focused design class diagram and two design pattern UML models.
-- JavaFX application for Windows 11 with shared inventory, source code, and run instructions.
-- Test cases, actual results, and execution evidence for the team's chosen testing route.
-- Word report covering design, constraints and measurable NFRs, testing, design patterns, and Scrum.
-- Links to the assigned repository, GitHub Project, Milestone 2 milestone, and final submission commit.
-- Scrum evidence from both sprints, including plans, backlog progress, reviews, retrospectives, and individual contributions.
-
+[Working Word report](Milestone-2/PearlMart-Milestone-2-Working-Report.docx)

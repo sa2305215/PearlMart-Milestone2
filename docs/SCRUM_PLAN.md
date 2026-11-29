@@ -1,15 +1,26 @@
 # Milestone 2 Scrum Plan (planning draft)
 
-Submission deadline: **2026-11-28 23:59**. Planned Sprint 1: **2026-11-23 to 2026-11-25** (3 calendar days). Planned Sprint 2: **2026-11-26 to 2026-11-27** (2 calendar days). **2026-11-28** is reserved for final verification and submission. These are planning dates; record actual activities and meetings truthfully.
+Submission deadline **November 28, 2026 at 23:59 Qatar time**.
 
-## Sprint 1 — Design and preparation (November 23–25, 2026)
-Goal: finalize the two sequence diagrams, focused class diagram, exactly three measurable NFRs, pattern designs, and testing approach. Backlog: #3 #4 #5 #6; sequence diagram review PR #2. Record the actual owner and dates for each issue.
+## Current GitHub Project schedule
 
-## Sprint 2 — Implementation, verification and delivery (November 26–27, 2026)
+The [Project Roadmap](https://github.com/users/sa2305215/projects/3/views/5) is the source for the configured iteration dates. Both ranges are inclusive.
+
+| Sprint | Configured dates | Goal |
+| --- | --- | --- |
+| Sprint 1 | November 18–22, 2026 | Design and test preparation |
+| Sprint 2 | November 23–27, 2026 | Implementation, integration, and verification |
+
+November 28 is the submission day. Issue #1 is assigned to Sprint 1. Issue #12 covers both sprints and has no single iteration assignment. The dates in the historical baseline below are the original planning estimates recorded on November 23. Use the Project dates above when referring to the current sprint schedule. Use verified activity dates when documenting work, reviews, and retrospectives.
+
+## Sprint 1 — Design and preparation (November 18–22, 2026)
+Goal: finalize the two sequence diagrams, focused class diagram, exactly three measurable NFRs, pattern designs, and testing approach. Backlog: #1 #3 #4 #5 #6. Sequence diagram review PR #2. Record the actual owner and dates for each issue.
+
+## Sprint 2 — Implementation, verification and delivery (November 23–27, 2026)
 Goal: deliver JavaFX UC04/UC13 using shared inventory, both patterns, executed tests and complete report. Backlog: #7 #8 #9 #10 #11. Both sprints: #12.
 
 ## Workflow
-Product backlog: repository Issues, sorted by priority. Sprint backlog: issue titles prefixed with sprint. Suggested board columns: Backlog, Ready, In Progress, In Review, Done. Only move work to Done after evidence is available. Suggested table fields: status, assignee, priority, estimate, start date, target date, sprint. Roadmap requires start and target dates in a GitHub Project; creating this document alone does not create a Project Roadmap view.
+Product backlog: repository Issues, sorted by priority. Sprint backlog: issue titles prefixed with sprint. Suggested board columns: Backlog, Ready, In Progress, In Review, Done. Only move work to Done after evidence is available. Suggested table fields: status, assignee, priority, estimate, start date, target date, sprint. The Project Roadmap uses the Sprint start and Sprint end fields.
 
 ## Evidence to record (actual work only)
 - Sprint planning: actual dates, participants, goal, committed issues, owners and estimates
@@ -19,7 +30,7 @@ Product backlog: repository Issues, sorted by priority. Sprint backlog: issue ti
 
 Do not backdate activities or describe unfinished work as completed.
 
-## Planned timeline (not completion evidence)
+## Historical task estimates recorded November 23
 | Work | Planned start | Target date | Status at planning |
 |---|---|---|---|
 | Focused class diagram (#3) | 2026-11-23 | 2026-11-25 | In progress (user reported) |
@@ -33,4 +44,3 @@ Do not backdate activities or describe unfinished work as completed.
 | Final report / package (#11) | 2026-11-26 | 2026-11-28 | Not verified |
 | Scrum evidence (#12) | 2026-11-23 | 2026-11-27 | Ongoing, actual evidence only |
 
-**Risk:** Sprint 2 is very short. Start implementation earlier if the team is already working on it; update dates to reflect actual work. GitHub Project Roadmap fields/views must be configured separately in the Project UI.
