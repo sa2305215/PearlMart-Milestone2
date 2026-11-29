@@ -14,9 +14,9 @@ Run `mvn clean test` from `Milestone-2`. Each JUnit case starts with fresh in-me
 
 ## Actual results
 
-All seven cases passed on the GitHub-hosted Windows runner with Temurin JDK 21. Maven reported seven tests, zero failures, zero errors, and zero skips. The actual outcomes matched every expected result in the table. [Workflow run](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) · [Maven job log](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/job/141070657059) · [Surefire reports](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/artifacts/15274019598).
+All seven cases passed on the GitHub-hosted Windows runner with Temurin JDK 21. Maven reported seven tests, zero failures, zero errors, and zero skips. JUnit assertions passed for each expected result in the table. [Workflow run](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) · [Maven job log](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/job/141070657059) · [Downloadable Surefire reports (GitHub sign-in may be required)](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/artifacts/15274019598).
 
 
 ## Interactive Windows 11 demo
 
-Status **Pending**. Upload screenshots to the [demo evidence folder](evidence/README.md), then add the screenshot links and actual observations here. Cover stock addition, a confirmed sale with a receipt, an insufficient-stock error, and cancellation with stock unchanged.
+**Evidence pending.** See the [interactive demo checklist](evidence/README.md) for the scenarios to capture and record.

@@ -4,8 +4,8 @@
 
 | Sprint | Configured dates | Goal | Backlog |
 | --- | --- | --- | --- |
-| [Sprint 1](https://github.com/users/sa2305215/projects/3/views/3) | November 18–22, 2026 | Prepare the sequence diagrams, focused class model, constraints and NFRs, pattern designs, and test plan. | #1, #3–#6 |
-| [Sprint 2](https://github.com/users/sa2305215/projects/3/views/4) | November 23–27, 2026 | Implement and integrate the JavaFX workflows, verify them, and prepare the submission package. | #7–#11 |
+| [Sprint 1](https://github.com/users/sa2305215/projects/3/views/3) | November 18–22, 2026 | Prepare the sequence diagrams, focused class model, constraints and NFRs, pattern designs, and test plan. | [#1](https://github.com/sa2305215/PearlMart-Milestone2/issues/1), [#3](https://github.com/sa2305215/PearlMart-Milestone2/issues/3), [#4](https://github.com/sa2305215/PearlMart-Milestone2/issues/4), [#5](https://github.com/sa2305215/PearlMart-Milestone2/issues/5), [#6](https://github.com/sa2305215/PearlMart-Milestone2/issues/6) |
+| [Sprint 2](https://github.com/users/sa2305215/projects/3/views/4) | November 23–27, 2026 | Implement and integrate the JavaFX workflows, verify them, and prepare the submission package. | [#7](https://github.com/sa2305215/PearlMart-Milestone2/issues/7), [#8](https://github.com/sa2305215/PearlMart-Milestone2/issues/8), [#9](https://github.com/sa2305215/PearlMart-Milestone2/issues/9), [#10](https://github.com/sa2305215/PearlMart-Milestone2/issues/10), [#11](https://github.com/sa2305215/PearlMart-Milestone2/issues/11), [#19](https://github.com/sa2305215/PearlMart-Milestone2/issues/19) |
 
 [Product Backlog](https://github.com/users/sa2305215/projects/3) · [Sprint Backlog](https://github.com/users/sa2305215/projects/3/views/2) · [Roadmap](https://github.com/users/sa2305215/projects/3/views/5) · [Board](https://github.com/users/sa2305215/projects/3/views/6) · [Milestone](https://github.com/sa2305215/PearlMart-Milestone2/milestone/1)
 
@@ -27,9 +27,9 @@ PR #13 merged on November 27. PRs #14 and #15 merged on November 28. PR #15 cont
 | Record | Evidence available | Team record needed |
 | --- | --- | --- |
 | Sprint 1 review | Sequence, constraints, class, and pattern PRs show deliverables and peer feedback. | Actual review date, participants, demonstrated work, feedback, and accepted or carried-over items. |
-| Sprint 1 retrospective | The planning record contains estimates and issue history. | Actual discussion, challenges, and agreed improvement actions. |
+| Sprint 1 retrospective | A team member reported that peer feedback improved NFRs and the class model, and proposed earlier agreement on class names, types, and responsibilities. [Issue #12 reflection](https://github.com/sa2305215/PearlMart-Milestone2/issues/12#issuecomment-7258415386) | Meeting date, participants, and agreed actions. |
 | Sprint 2 review | Java implementation and Windows CI show delivered workflows and automated results. | Actual review date, participants, demonstration and feedback, and remaining items. |
-| Sprint 2 retrospective | The issue and CI history show progress and pending verification. | Actual discussion, lessons learned, and agreed improvement actions. |
+| Sprint 2 retrospective | A team member proposed checking UML against code throughout development, identifying the latest files, and allowing more integration time. [Issue #12 reflection](https://github.com/sa2305215/PearlMart-Milestone2/issues/12#issuecomment-7258415386) | Meeting date, participants, and agreed actions. |
 
 Record the team’s accounts of these activities in [issue #12](https://github.com/sa2305215/PearlMart-Milestone2/issues/12) using the [review and retrospective template](../docs/SPRINT_REVIEW_RETRO_TEMPLATE.md).
 
