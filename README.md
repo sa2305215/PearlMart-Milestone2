@@ -7,6 +7,11 @@ contains the design sequence diagrams for UC04 Add Goods and UC13 Process Sale.
 The sale sequence includes UC14 stock verification, UC15 payable amount calculation,
 UC16 discount and tax rules, and UC17 pending-sale cancellation.
 
+## Running the app
+
+Read the [setup guide](swe-ms2-source/README.md) before running on a new device.
+JavaFX has to be installed and configured in Eclipse first.
+
 ## Remaining deliverables
 
 - Focused design class diagram and two design pattern UML models.

@@ -1,0 +1,137 @@
+
+
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.AddGoodsController"
+            prefHeight="470.0"
+            prefWidth="650.0">
+
+    <children>
+
+        <!-- Item ID -->
+        <Label layoutX="138.0" layoutY="44.0"
+               text="Item ID:" />
+
+        <TextField fx:id="itemIdField"
+                   layoutX="300.0" layoutY="39.0"
+                   prefHeight="26.0" prefWidth="186.0" />
+
+        <!-- Barcode -->
+        <Label layoutX="138.0" layoutY="77.0"
+               text="Barcode:" />
+
+        <TextField fx:id="barcodeField"
+                   layoutX="300.0" layoutY="72.0"
+                   prefHeight="26.0" prefWidth="186.0" />
+
+        <!-- Item Name -->
+        <Label layoutX="138.0" layoutY="109.0"
+               text="Item name:" />
+
+        <TextField fx:id="itemNameField"
+                   layoutX="300.0" layoutY="104.0"
+                   prefHeight="26.0" prefWidth="186.0" />
+
+        <!-- Price -->
+        <Label layoutX="138.0" layoutY="141.0"
+               text="Price:" />
+
+        <TextField fx:id="priceField"
+                   layoutX="300.0" layoutY="136.0"
+                   prefHeight="26.0" prefWidth="186.0" />
+
+        <!-- Quantity -->
+        <Label layoutX="138.0" layoutY="174.0"
+               text="Quantity to be added:" />
+
+        <TextField fx:id="quantityField"
+                   layoutX="300.0" layoutY="169.0"
+                   prefHeight="26.0" prefWidth="186.0" />
+
+        <!-- Manufacturer -->
+        <Label layoutX="138.0" layoutY="207.0"
+               text="Manufacturer:" />
+
+        <TextField fx:id="manufacturerField"
+                   layoutX="300.0" layoutY="202.0"
+                   prefHeight="26.0" prefWidth="186.0" />
+
+        <!-- Place of Origin -->
+        <Label layoutX="138.0" layoutY="240.0"
+               text="Place of Origin:" />
+
+        <TextField fx:id="placeOfOriginField"
+                   layoutX="300.0" layoutY="235.0"
+                   prefHeight="26.0" prefWidth="186.0" />
+
+        <!-- Expiration Date -->
+        <Label layoutX="138.0" layoutY="273.0"
+               text="Expiration date:" />
+
+        <DatePicker fx:id="expirationDateField"
+                    layoutX="300.0" layoutY="269.0"
+                    prefWidth="186.0" />
+
+        <!-- Comments -->
+        <Label layoutX="139.0" layoutY="303.0"
+               text="Comments:" />
+
+        <TextArea fx:id="commentsField"
+                  layoutX="300.0" layoutY="301.0"
+                  prefHeight="39.0" prefWidth="186.0"
+                  wrapText="true" />
+
+        <!-- Divider -->
+        <Separator layoutX="25.0" layoutY="350.0"
+                   prefWidth="600.0" />
+
+        <!-- Buttons -->
+        <Button fx:id="searchButton"
+                layoutX="90.0" layoutY="367.0"
+                prefWidth="100.0"
+                mnemonicParsing="false"
+                onAction="#handleSearch"
+                text="Search" />
+
+        <Button fx:id="previewButton"
+                layoutX="210.0" layoutY="367.0"
+                prefWidth="100.0"
+                mnemonicParsing="false"
+                onAction="#handlePreview"
+                text="Preview" />
+
+        <Button fx:id="confirmButton"
+                layoutX="330.0" layoutY="367.0"
+                prefWidth="100.0"
+                mnemonicParsing="false"
+                onAction="#handleConfirm"
+                text="Confirm" />
+
+        <Button fx:id="backButton"
+                layoutX="450.0" layoutY="367.0"
+                prefWidth="100.0"
+                mnemonicParsing="false"
+                onAction="#handleBackToMain"
+                text="Back" />
+
+        <!-- Result Message -->
+        <Label layoutX="45.0" layoutY="420.0"
+               text="Result:" />
+
+        <Label fx:id="resultLabel"
+               layoutX="100.0" layoutY="415.0"
+               prefWidth="520.0"
+               prefHeight="45.0"
+               wrapText="true" />
+
+    </children>
+</AnchorPane>
