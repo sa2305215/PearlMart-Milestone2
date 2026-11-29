@@ -1,14 +1,12 @@
 # Milestone 2 design artifacts
 
-## Revised sequence diagrams
-
-This is the updated version based on feedback on the Milestone 2 class diagram.
+## Sequence diagrams aligned to the focused class model
 
 - [Editable Visual Paradigm project](PearlMart%20Design%20Sequence%20Diagrams%20-%20Updated.vpp)
-- [UC04 – Add Goods (PNG)](UC04%20-%20Add%20Goods.png) adds the `AddGoodsView` lifeline and aligns the view calls with the class diagram.
-- [UC13 – Process Sale (PNG)](UC13%20-%20Process%20Sale.png) adds the `ProcessSaleView` and `SaleLine` lifelines and shows each line subtotal being calculated before discounts and tax.
+- [UC04 Add Goods (PNG)](UC04%20-%20Add%20Goods.png) shows the JavaFX boundary, controller, and `InventoryService` handling lookup, preview, confirmation, and recovery if a write fails.
+- [UC13 Process Sale (PNG)](UC13%20-%20Process%20Sale.png) shows `SaleService`, the availability, pricing and cancellation services, `SaleItem` subtotals, and receipt generation.
 
-The revised sequence diagrams use the focused UML model’s class and operation names. The [prototype README](../README.md) identifies the Java implementation entry points.
+The sequence diagrams use the participants and operation names declared in the [focused class model](updatedMS2CD.vpp). The Add Goods factory is referenced by an attribute in that model, so its internal call is folded into the new-item flow. The [prototype README](../README.md) identifies the Java implementation entry points.
 
 ## Focused class diagram
 
