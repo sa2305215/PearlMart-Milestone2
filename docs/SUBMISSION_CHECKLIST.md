@@ -4,7 +4,6 @@ Deadline: 28 November 2026, 23:59.
 
 - [ ] Two editable Visual Paradigm sequence diagrams: UC04 and UC13 (including UC14–UC17 behavior where relevant)
 - [ ] Focused design class diagram with attributes, operations, relationships and multiplicities
-- [ ] Small architectural sketch and explanation
 - [ ] At least four classified constraints, exactly three measurable NFRs, and assumptions/scope distinction
 - [ ] JavaFX Windows 11 prototype with UC04, UC13, shared inventory and transaction consistency
 - [ ] Two implemented design patterns from different categories, excluding Singleton, with UML and justification

@@ -25,14 +25,12 @@ Tax defaults to 0%. These values are prototype assumptions, supplied as
 
 ## Design and verification
 
-- `design/` contains the existing Visual Paradigm models, image exports, and constraints/NFR material.
+- [Design artifacts](design/README.md) contains the revised sequence diagrams, focused class diagram, pattern diagrams, and constraints and NFR document.
 - `Inventory.ItemCreator` defines the Factory Method used by `StandardItemCreator` when registering goods.
 - `SalesFacade` is the JavaFX checkout entry point for availability, pricing, deduction, receipts, and cancellation.
 - [Route A test cases and actual results](TESTING.md) cover both workflows and transaction consistency.
-- [Sprint planning evidence](../docs/SPRINT_PLANNING_EVIDENCE.md) records the available team history.
+- [Sprint planning evidence](SPRINT_PLANNING_EVIDENCE.md) records the available team history.
 
-[Repository](https://github.com/sa2305215/PearlMart-Milestone2) · [Projects](https://github.com/users/sa2305215/projects/3) · [Milestones](https://github.com/sa2305215/PearlMart-Milestone2/milestone/1)
-
-[Windows CI evidence](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) · [Verified implementation commit](https://github.com/sa2305215/PearlMart-Milestone2/commit/84112ce8d5a248da861a362496fcdafab3c9f002)
+[Submission record](SUBMISSION.md) lists the repository, GitHub Project, milestone, and evidence links.
 
 [Working Word report](PearlMart-Milestone-2-Working-Report.docx)
