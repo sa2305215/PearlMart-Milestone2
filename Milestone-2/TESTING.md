@@ -17,6 +17,15 @@ Run `mvn clean test` from `Milestone-2`. Each JUnit case starts with fresh in-me
 All seven cases passed on the GitHub-hosted Windows runner with Temurin JDK 21. Maven reported seven tests, zero failures, zero errors, and zero skips. JUnit assertions passed for each expected result in the table. [Workflow run](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) · [Maven job log](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/job/141070657059) · [Downloadable Surefire reports (GitHub sign-in may be required)](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189/artifacts/15274019598).
 
 
-## Interactive Windows 11 demo
+## Interactive demo
 
-**Evidence pending.** See the [interactive demo checklist](evidence/README.md) for the scenarios to capture and record.
+The [report screenshot excerpts](evidence/pearlmart-interactive-demo.pdf) document manual checks of the JavaFX workflows.
+
+| Cases | Visible outcome | Evidence PDF pages |
+| --- | --- | --- |
+| AG-01–AG-03 | New item registered with 15 units, existing Milk stock increased from 10 to 15, and a zero quantity was rejected. | 1–2 |
+| PS-01–PS-02 | Single-line and multiline sales produced receipts. Add Goods lookups showed the reduced quantities after checkout. | 3–4 |
+| PS-03 | A request for 8 units of Rice was rejected with 5 available. | 4 |
+| PS-06 | The pending sale was cancelled and a subsequent Add Goods lookup showed Milk stock still at 10. | 4–5 |
+
+The report screenshots use a different demo configuration from the CI-tested prototype on `main`. The sale screenshots show a 5% tax setting, while the repository prototype defaults to 0% tax. The screenshot excerpts do not independently identify the OS version. The [Windows CI run](https://github.com/sa2305215/PearlMart-Milestone2/actions/runs/46174700189) verifies compilation and the seven automated cases for the source and Maven configuration on `main`.

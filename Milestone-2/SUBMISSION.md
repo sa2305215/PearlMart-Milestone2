@@ -9,9 +9,10 @@
 
 [Design artifacts](design/README.md) · [Testing evidence](TESTING.md) · [Scrum and GitHub evidence](SCRUM_EVIDENCE.md) · [Working Word report](PearlMart-Milestone-2-Working-Report.docx)
 
+The [interactive demo evidence](evidence/README.md) records manual UC04 and UC13 checks. The testing record explains how the screenshot build differs from the Windows CI-tested configuration.
+
 ## Verification remaining
 
-- Capture interactive Windows 11 evidence for UC04 and UC13.
 - Reconcile remaining differences between the UML model and the Java implementation. Include the verified UML exports in the report.
 - Confirm the Word report layout and obtain team-confirmed sprint review records and retrospective actions.
 - Record the final submission commit when the package is complete. Each team member submits their individual peer evaluation through Blackboard.
