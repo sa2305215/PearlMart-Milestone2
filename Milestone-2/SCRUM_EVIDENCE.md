@@ -40,4 +40,3 @@ Record the team’s accounts of these activities in [issue #12](https://github.c
 - **Suggested improvement:** Agree on shared class names, types, and responsibilities earlier, then check UML and code consistency throughout each sprint.
 - **GUI verification:** The contributor reported that they had not personally tested both Add Goods and Process Sale in the finished app. Team-level interactive verification remains unconfirmed.
 
-This is an individual reflection. The dates, participants, and agreed actions for the team's retrospectives remain unconfirmed.
