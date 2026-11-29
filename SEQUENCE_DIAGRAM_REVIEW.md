@@ -1,10 +1,5 @@
-# PearlMart Milestone 2 — Sequence Diagram Review
+# PearlMart Milestone 2 sequence diagram review
 
-Please review the two sequence diagrams in `PearlMart Design Sequence Diagrams.vpp`:
+The review covered the message flows, lifelines, UML notation, and consistency with Milestone 1 for UC04 Add Goods and UC13 Process Sale. [Original review issue](https://github.com/sa2305215/PearlMart-Milestone2/issues/1) · [Review pull request](https://github.com/sa2305215/PearlMart-Milestone2/pull/2)
 
-- UC04 — Add Goods
-- UC13 — Process Sale
-
-Check message flows, lifelines, UML notation, and consistency with Milestone 1.
-
-The diagram file is already committed to `main`; this PR adds a review checklist and does not modify the diagram file.
+The [latest editable model and PNG exports](Milestone-2/design/README.md#latest-sequence-diagrams) incorporate the focused class diagram review and supersede the earlier sequence model reviewed here.
